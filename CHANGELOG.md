@@ -1,0 +1,10 @@
+# Changelog
+
+## 2.2 · Release candidate
+
+- Translated shortcut menus, prompts, progress notifications, errors, project reports and review instructions to English. Existing source text and saved project content are preserved.
+- Added a Recent Projects picker for the last 20 names and a project menu for continuing, editing, exporting, inspecting, copying and importing changes. Open from Files still accepts a saved request or snapshot.
+- Kept ChatGPT as an explicit model option with a sharing notice. Auto uses Apple Intelligence only.
+- Separated fixture and benchmark recovery from production storage. The native resume test now loads a project through the picker.
+- Made the generator independent of archived V5 shortcuts. Added public installation and source packages with SHA-256 checksums.
+- Added a direct signed download, an example project, troubleshooting steps and the MIT license to the public distribution.

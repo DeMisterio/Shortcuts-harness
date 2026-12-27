@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+diagnostics/
+benchmark/
+original/
+*.shortcut
+!/downloads/Iphone-VideCode 2.2.shortcut
+Active.json
+Previous.json
+Recent.txt
+Request.txt
+state.json
+REPORT.md
+.env
+.env.*
+*.pem
+*.key

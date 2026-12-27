@@ -1,0 +1,5 @@
+Build a complete playable single-player browser game called Neon Escape. Create exactly these three files at the root, in order:
+index.html
+style.css
+app.js
+Use only HTML, CSS and JavaScript. No libraries, external assets or dependencies. The player pilots a glowing spacecraft through an endless asteroid field. Include responsive Canvas rendering, keyboard and touch controls, delta-time movement, asteroid spawning, collisions with three lives, collectible crystals, increasing difficulty, score and persistent high score, pause and resume, particles, game over and restart. Make it polished, legible and playable on a phone. Opening index.html locally should work. Keep the implementation compact and complete.
