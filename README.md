@@ -4,8 +4,7 @@
 
 <p align="center">
   <strong>A coding harness for Apple Intelligence inside Apple Shortcuts.</strong><br>
-  Describe what you want to build. The shortcut plans the files, saves each step in iCloud Drive<br>
-  and asks the model to review the code. Resume later or export the sources as a ZIP.
+  Turn a prompt into editable files in iCloud Drive. Review the code, resume a saved project or export a ZIP.
 </p>
 
 <p align="center">
@@ -13,10 +12,10 @@
 </p>
 
 <p align="center">
-  <a href="docs/USAGE.md"><strong>User guide</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/DeMisterio/Shortcuts-harness/raw/refs/heads/main/downloads/Iphone-VideCode%202.2.shortcut">Signed download</a> &nbsp; · &nbsp;
-  <a href="docs/VALIDATION.md">Test results</a> &nbsp; · &nbsp;
-  <a href="LICENSE">MIT license</a>
+  <a href="docs/USAGE.md"><strong>Guide</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/DeMisterio/Shortcuts-harness/raw/refs/heads/main/downloads/Iphone-VideCode%202.2.shortcut">Signed file</a> &nbsp;·&nbsp;
+  <a href="docs/VALIDATION.md">Tests</a> &nbsp;·&nbsp;
+  <a href="LICENSE">MIT</a>
 </p>
 
 ## Install on iPhone
@@ -28,7 +27,7 @@ You’ll need Shortcuts, iCloud Drive and access to the Apple Intelligence **Use
 3. Run it, choose **New Project** and allow file access when prompted.
 
 <details>
-<summary><strong>On a computer? Scan to install on your iPhone</strong></summary>
+<summary><strong>Scan to install on iPhone</strong></summary>
 
 <p align="center">
   <a href="https://www.icloud.com/shortcuts/d8fc11fd55344b759641a0ab0ef5ea03"><img src="docs/assets/install.png" width="204" alt="QR code for the iCloud shortcut"></a><br>
@@ -42,10 +41,14 @@ You’ll need Shortcuts, iCloud Drive and access to the Apple Intelligence **Use
 Name the project **Reading List** and paste this prompt.
 
 ```text
-Build a reading list with index.html, style.css and app.js.
-Let me add a book, mark it as read and remove it.
-Save my list locally so it survives a page reload.
-Make it easy to use on a phone. Use no external libraries.
+Build a reading list.
+Use index.html, style.css
+and app.js. No libraries.
+
+Let me add books, mark them
+as read and remove them.
+Keep my list after a reload.
+Design it for a phone.
 ```
 
 Choose **Cloud** if available and keep Shortcuts open. You can also [choose another model](docs/USAGE.md#choose-a-model), including **On-Device** or the optional **ChatGPT** extension. Auto never sends your project to ChatGPT.
