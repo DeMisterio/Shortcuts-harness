@@ -1,11 +1,14 @@
-"""Generate the Files-only Iphone-VideCode agent and isolated native test variants."""
+"""Generate the Shortcuts-harness workflow and isolated native test variants."""
 
 import prompts
 from models import CHOICES, MODELS, call
 from workflow import ROOT, Flow, attachment, token
 
+PROJECT_NAME = "Shortcuts-harness"
+VERSION = "2.2"
+# Keep the published workflow and existing iCloud project folders compatible.
 NAME = "Iphone-VideCode"
-RELEASE = NAME + " 2.2"
+RELEASE = f"{NAME} {VERSION}"
 SCHEMA = "Iphone-VideCode/1"
 TITLE_BODY = r"[\w-](?:[\w -]{0,54}[\w-])?"
 TITLE = rf"\A{TITLE_BODY}\z"

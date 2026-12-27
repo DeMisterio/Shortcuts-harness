@@ -1,4 +1,6 @@
-# Validation for Iphone-VideCode 2.2
+# Shortcuts-harness 2.2 validation
+
+The [iCloud share](https://www.icloud.com/shortcuts/d8fc11fd55344b759641a0ab0ef5ea03) is named **Iphone-VideCode 2.2**. All 1,965 actions in that share matched the signed GitHub download when the project was renamed. The QR code encodes the same iCloud URL.
 
 ## Automated checks
 

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="228" height="48" viewBox="0 0 228 48" role="img" aria-labelledby="title">
+  <title id="title">Add to Shortcuts via iCloud</title>
+  <defs>
+    <linearGradient id="fill" x2="1" y2=".25"><stop stop-color="#1257ce"/><stop offset="1" stop-color="#5540dd"/></linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="227" height="47" rx="14" fill="url(#fill)" stroke="#97afff" stroke-opacity=".6"/>
+  <g stroke="white" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M26 30h-1a6 6 0 0 1-1-12 8.5 8.5 0 0 1 16 2 5 5 0 0 1 0 10h-2M32 23v12m-4-4 4 4 4-4"/>
+    <path d="M195 29l10-10m-9 0h9v9"/>
+  </g>
+  <text x="118" y="30" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="white">Add to Shortcuts</text>
+</svg>

@@ -1,107 +1,76 @@
-# Iphone-VideCode
+<p align="center">
+  <img src="docs/assets/header.svg" width="100%" alt="Shortcuts-harness — Build a project from a prompt on iPhone.">
+</p>
 
-**Build a small coding project from a prompt on your iPhone.** Describe a reading list, a study timer or a personal website. Iphone-VideCode plans the files, writes the code and asks your chosen model to review how the pieces fit together. Pick up where you left off, request a change to one file or take the whole project with you as a ZIP.
+<p align="center">
+  <strong>A coding harness for Apple Intelligence inside Apple Shortcuts.</strong><br>
+  Describe what you want to build. The shortcut plans the files, saves each step in iCloud Drive<br>
+  and asks the model to review the code. Resume later or export the sources as a ZIP.
+</p>
 
-[**Download the signed shortcut · 2.2**](https://github.com/DeMisterio/Iphone-VideCode/raw/refs/heads/main/downloads/Iphone-VideCode%202.2.shortcut) · [Install](#install-on-iphone) · [Try it](#build-your-first-project) · [Troubleshooting](#troubleshooting) · [MIT license](LICENSE)
+<p align="center">
+  <a href="https://www.icloud.com/shortcuts/d8fc11fd55344b759641a0ab0ef5ea03"><img src="docs/assets/add.svg" width="228" alt="Add to Shortcuts via iCloud"></a>
+</p>
 
-> **2.2 is a release candidate targeting iOS 27.** The signed shortcut was imported on macOS 27.3. Physical iPhone and live model checks are still pending. See [what was tested](docs/VALIDATION.md).
+<p align="center">
+  <a href="docs/USAGE.md"><strong>User guide</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/DeMisterio/Shortcuts-harness/raw/refs/heads/main/downloads/Iphone-VideCode%202.2.shortcut">Signed download</a> &nbsp; · &nbsp;
+  <a href="docs/VALIDATION.md">Test results</a> &nbsp; · &nbsp;
+  <a href="LICENSE">MIT license</a>
+</p>
 
 ## Install on iPhone
 
-You need Apple Shortcuts, iCloud Drive and access to the Apple Intelligence **Use Model** action. ChatGPT is optional. The shortcut runs without a separate server, Python installation or API key on your phone.
+You’ll need Shortcuts, iCloud Drive and access to the Apple Intelligence **Use Model** action. No API key, server or Python installation is required on your phone.
 
-1. Tap **Download the signed shortcut** above. If you downloaded this repository as a ZIP, unzip it in Files and open the `downloads` folder.
-2. Open **Iphone-VideCode 2.2.shortcut** in Shortcuts. Review the actions and tap **Add Shortcut**. You can keep earlier versions installed.
-3. Run **Iphone-VideCode 2.2**. Allow access to the project files when prompted. To check storage before using a model, choose **Settings & Tools → Test File Access**.
+1. [Open the shortcut in iCloud](https://www.icloud.com/shortcuts/d8fc11fd55344b759641a0ab0ef5ea03). The shared 2.2 release still appears as **Iphone-VideCode 2.2**.
+2. Review the actions and tap **Add Shortcut**.
+3. Run it, choose **New Project** and allow file access when prompted.
 
-## Build your first project
+<details>
+<summary><strong>On a computer? Scan to install on your iPhone</strong></summary>
 
-Choose **New Project**, enter **Reading List** as the project name and paste this request.
+<p align="center">
+  <a href="https://www.icloud.com/shortcuts/d8fc11fd55344b759641a0ab0ef5ea03"><img src="docs/assets/install.png" width="204" alt="QR code for the iCloud shortcut"></a><br>
+  Open Camera on your iPhone and point it at this code.
+</p>
+
+</details>
+
+## Try a reading list
+
+Name the project **Reading List** and paste this prompt.
 
 ```text
-Build a phone-friendly reading list using index.html, style.css and app.js.
+Build a reading list with index.html, style.css and app.js.
 Let me add a book, mark it as read and remove it.
 Save my list locally so it survives a page reload.
-Use no external libraries. Include a helpful message when the list is empty.
+Make it easy to use on a phone. Use no external libraries.
 ```
 
-Choose **Cloud** for a first run if it is available. Keep Shortcuts in the foreground and run one copy at a time. Progress notifications show which file is being written or reviewed.
+Choose **Cloud** if available and keep Shortcuts open. You can also [choose another model](docs/USAGE.md#choose-a-model), including **On-Device** or the optional **ChatGPT** extension. Auto never sends your project to ChatGPT.
 
-The final message gives you a session folder. In **Files**, go to **iCloud Drive → Shortcuts → Iphone-VideCode → Projects → Reading List** and open that session.
+When the run finishes, open the session shown in the final message under **Files → iCloud Drive → Shortcuts → Iphone-VideCode → Projects → Reading List**.
 
-```text
-Reading List/
-└── <session>/
-    ├── Project/       Source files to keep, edit or share
-    ├── History/       Earlier drafts accepted during this run
-    ├── REPORT.md      Review results, missing files and manual checks
-    └── state.json     Saved task, plan, source text and progress
-```
-
-**COMPLETE** means the model passed the project in static review. The shortcut never runs generated code. Read the files and `REPORT.md` before testing. For this example, after inspecting the project, open `index.html` in a browser on your computer. Add a book, mark it as read, reload, then delete it. Check that the empty-list message returns.
-
-## Make a change
-
-Run the shortcut again and choose **Current Project → Make Changes**. You can describe a general change or put a file path on the first line to target a specific file. For example, try this request.
-
-```text
-style.css
-Make the text easier to read in dark mode and increase the space between buttons.
-Keep the existing layout and class names.
-```
-
-Choose a model. The new session keeps the previous folder intact. If you edited the source files yourself, use **Import File Edits** before exporting.
-
-## Manage projects
-
-**Current Project** opens the active snapshot. **Recent Projects** lists the last 20 project names, newest first. Choose a name to see its status, step and last model. Older sessions stay in Files even after leaving the list.
-
-| Project action | When to use it |
+| In your session | What you get |
 | --- | --- |
-| **Continue** | Resume a paused run or make a finished project current. Finished projects need no model call. |
-| **Make Changes** | Ask for a revision to the project or a specific file. |
-| **Export ZIP** | Export the saved source files without calling a model. The ZIP is next to the new `Project/` folder. This leaves the current project and Recents unchanged. |
-| **Project Details** | Look up the file list and session location without writing files. |
-| **Save a Copy** | Give the project a different name. The copy becomes current and the original stays in Files. |
-| **Import File Edits** | Read and review nonempty edits to known paths in the selected session’s `Project/` folder. Missing or empty files keep their saved contents. |
+| `Project/` | The source files you can edit or export |
+| `REPORT.md` | Review findings, missing files and steps to test the result |
+| `state.json` | The checkpoint you can reopen from Files |
+| `History/` | Earlier drafts accepted during this run |
 
-To open a specific version, choose **Open from Files** and select its `state.json`. Earlier projects appear in Recents after you continue, edit or copy them in 2.2. **Settings & Tools → Previous Checkpoint** opens the most recent global backup, which may belong to a different project.
+**The shortcut never runs generated code.** A **COMPLETE** result means it passed the model’s static review. Inspect the files before running them.
 
-## Choose a model
+## Keep working
 
-| Model | What it does |
-| --- | --- |
-| **Cloud** | Uses the Apple Intelligence cloud model. |
-| **Cloud Pro** | Requests a larger context for longer files and tasks. |
-| **On-Device** | Requests local generation. Project files still sync through iCloud Drive. |
-| **ChatGPT** | Sends the task and relevant project content to the system ChatGPT extension when you choose it. Requires an available extension. |
-| **Auto** | Starts with Cloud and can switch to On-Device after an unusable response. It can resume an interrupted cloud run locally. It never selects ChatGPT. |
+- **[Change one file](docs/USAGE.md#make-a-change)** — Choose **Make Changes** and put the file path on the first line.
+- **[Resume a project](docs/USAGE.md#manage-projects)** — Pick one of your last 20 projects or open an older `state.json`.
+- **[Export a ZIP](docs/USAGE.md#export-a-zip)** — Save the source files without calling a model.
 
-## Troubleshooting
+[Fix a paused run](docs/USAGE.md#troubleshooting) · [Limits and privacy](docs/USAGE.md#limits-and-privacy) · [Report an issue](https://github.com/DeMisterio/Shortcuts-harness/issues/new)
 
-| What happened | What to do |
-| --- | --- |
-| The shortcut stopped before planning finished | Use **Open from Files** to select the session’s `Request.txt`, then try a different model. |
-| The run paused or the model stopped responding | Check `REPORT.md`. Choose **Current Project → Continue** or open the session’s `state.json`. You can switch models. |
-| The task is too long for On-Device | Shorten the request or choose **Cloud Pro** if available. |
-| You want shorter runs | Go to **Settings & Tools → Step Limit**. Choose 6, 12, 24, 36 or 60 steps. The default is 36. Planning is separate. |
-| A recent project is unavailable | Check that the session folder is available in iCloud Drive. Use **Open from Files** to pick another snapshot. |
-| The ZIP is missing or incomplete | Check `REPORT.md` for missing files. Export includes saved sources only and needs at least one file. |
-| You need a different set of files | Start a new project and list the required paths in your request. The file list is fixed during planning. |
+---
 
-## Limits and privacy
+**Shortcuts-harness 2.2** · Release candidate for iOS 27. Tested with fixtures on macOS 27.3. Physical iPhone and live model checks are pending.
 
-- Use 1–56 letters, digits, spaces, underscores or hyphens for the project name. Reusing a name groups sessions in one folder.
-- Plan up to 12 text files with extensions and up to four nested folders. Use ASCII letters, numbers, underscores and hyphens in file and folder names.
-- Tasks, code and review context may be shared with the selected model. Keep secrets out of prompts and files. Only open snapshots you trust.
-- `Active.json` and `Previous.json` contain working snapshots. `Recent.txt` stores project names and session IDs. These live under `Projects/` in iCloud Drive. Use **Export ZIP** to share just the sources and inspect the archive first.
-
-## For developers
-
-The Mac build uses Python 3.10+ and the standard library. Run `make check` to test the generated workflow and `make build` to create the unsigned shortcut. See the [build and signing guide](docs/DEVELOPMENT.md), [validation record](docs/VALIDATION.md) and [changelog](CHANGELOG.md).
-
-To report a problem, [open an issue](https://github.com/DeMisterio/Iphone-VideCode/issues/new) with your OS version, selected model, steps to reproduce and the error message. Remove personal data and avoid posting your project snapshots.
-
-## License
-
-[MIT](LICENSE) © 2026 DeMisterio
+[Build on Mac](docs/DEVELOPMENT.md) · [Changelog](CHANGELOG.md) · [MIT](LICENSE) © 2026 DeMisterio

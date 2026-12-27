@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="344" viewBox="0 0 1200 344" role="img" aria-labelledby="title description">
+  <title id="title">Shortcuts-harness</title>
+  <desc id="description">Build a project from a prompt on iPhone. A code symbol floats on three stacked glass tiles.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="344" rx="32"/></clipPath>
+    <linearGradient id="sky" x2="1" y2=".45">
+      <stop stop-color="#080f21"/><stop offset=".58" stop-color="#121732"/><stop offset="1" stop-color="#1b1038"/>
+    </linearGradient>
+    <radialGradient id="blue"><stop stop-color="#1767fa" stop-opacity=".58"/><stop offset="1" stop-color="#1767fa" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pink"><stop stop-color="#d349fb" stop-opacity=".48"/><stop offset="1" stop-color="#9029ef" stop-opacity="0"/></radialGradient>
+    <linearGradient id="tint" x2="1" y2=".4"><stop stop-color="#8ef8fb"/><stop offset=".5" stop-color="#8bb4ff"/><stop offset="1" stop-color="#d7a4ff"/></linearGradient>
+    <linearGradient id="rim" x2="1" y2=".6">
+      <stop stop-color="#9bfafa"/><stop offset=".29" stop-color="#c5e0ff"/><stop offset=".65" stop-color="#7c96ff"/><stop offset="1" stop-color="#ffd1fb"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1=".1" x2=".95" y2=".8">
+      <stop stop-color="#6ce8fb"/><stop offset=".32" stop-color="#4589fd"/><stop offset=".63" stop-color="#6653fb"/><stop offset="1" stop-color="#d56ee9"/>
+    </linearGradient>
+    <linearGradient id="middle" x2="1" y2=".35">
+      <stop stop-color="#23c9ea"/><stop offset=".49" stop-color="#0e3cce"/><stop offset="1" stop-color="#ad43eb"/>
+    </linearGradient>
+    <linearGradient id="base" x2="1" y2=".3">
+      <stop stop-color="#2887ea"/><stop offset=".5" stop-color="#18258d"/><stop offset="1" stop-color="#7d43dd"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#5adaff"/><stop offset=".04" stop-color="#206dc9"/><stop offset=".45" stop-color="#2036be"/><stop offset=".5" stop-color="#6175fc"/><stop offset=".55" stop-color="#4f37ca"/><stop offset=".96" stop-color="#a440d3"/><stop offset="1" stop-color="#ffbbe9"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#adccff" opacity=".27"/></pattern>
+    <path id="tile" d="M-145 -17 -34 -77 Q0 -95 34 -77 L145 -17 Q176 0 145 17 L34 77 Q0 95 -34 77 L-145 17 Q-176 0 -145 -17Z"/>
+    <path id="depth" d="M-160.5 0Q-160 10 -145 17L-34 77Q0 95 34 77L145 17Q160 10 160.5 0V10Q160 20 145 27L34 87Q0 105 -34 87L-145 27Q-160 20 -160.5 10Z"/>
+    <path id="star" d="M0 -13C1.5 -3 3 -1.5 13 0 3 1.5 1.5 3 0 13 -1.5 3 -3 1.5 -13 0 -3 -1.5 -1.5 -3 0 -13Z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="344" fill="url(#sky)"/>
+    <ellipse cx="872" cy="317" rx="460" ry="295" fill="url(#blue)"/>
+    <ellipse cx="1140" cy="82" rx="355" ry="283" fill="url(#pink)"/>
+    <rect x="704" width="496" height="344" fill="url(#grid)"/>
+    <g fill="none" stroke-width="1.3">
+      <path d="M560 344 876 172 560 0M1200 38 956 172 1200 306M682 0 998 172 682 344" stroke="#90cfff" opacity=".13"/>
+      <path d="M660 344 978 172 660 0M1200 316 938 172 1200 28" stroke="#cfb6ff" stroke-dasharray="3 7" opacity=".4"/>
+      <path d="M616 344 771 260Q795 247 795 228V120M1116 168V141Q1116 130 1136 119L1200 84" stroke="url(#rim)" opacity=".6"/>
+      <path d="M696 0 789 51Q810 62 810 82V126M1104 245 1200 298" stroke="url(#rim)" opacity=".55"/>
+    </g>
+    <g fill="#acdeff"><circle cx="795" cy="224" r="4"/><circle cx="1116" cy="168" r="4"/><circle cx="810" cy="83" r="3.5"/></g>
+    <g transform="translate(953 114)" stroke-linejoin="round">
+      <g transform="translate(0 101)"><use xlink:href="#depth" fill="url(#edge)"/><use xlink:href="#tile" fill="url(#base)" stroke="url(#rim)" stroke-width="2"/></g>
+      <g transform="translate(0 51)"><use xlink:href="#depth" fill="url(#edge)"/><use xlink:href="#tile" fill="url(#middle)" stroke="url(#rim)" stroke-width="2"/></g>
+      <use xlink:href="#depth" fill="url(#edge)"/>
+      <use xlink:href="#tile" fill="url(#top)" stroke="url(#rim)" stroke-width="3"/>
+      <use xlink:href="#tile" transform="scale(.915)" stroke="white" opacity=".32" stroke-width="1.5" fill="none"/>
+      <path d="M-43 -17 -75 0 -43 17M43 -17 75 0 43 17M14 -30 -14 30" stroke="#fff" stroke-width="12" stroke-linecap="round" fill="none"/>
+    </g>
+    <g fill="#e1fcff">
+      <use xlink:href="#star" transform="translate(758 139) scale(.8)"/>
+      <use xlink:href="#star" transform="translate(1080 49) scale(1.05)"/>
+      <use xlink:href="#star" transform="translate(1142 205) scale(.55)"/>
+      <use xlink:href="#star" transform="translate(844 290) scale(.6)"/>
+    </g>
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+      <g fill="none" stroke="#85defb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m70 77 10 8 -10 8m16 0h14"/></g>
+      <text x="116" y="92" fill="#aee4ff" font-size="19" font-weight="600" letter-spacing="3.2">APPLE SHORTCUTS</text>
+      <text x="64" y="196" font-size="76" font-weight="700" letter-spacing="-3.3" fill="#f8faff">Shortcuts<tspan fill="url(#tint)">-harness</tspan></text>
+      <text x="69" y="258" font-size="32" font-weight="400" letter-spacing="-.5" fill="#d0dbf2">Build a project from a prompt on iPhone.</text>
+    </g>
+  </g>
+</svg>

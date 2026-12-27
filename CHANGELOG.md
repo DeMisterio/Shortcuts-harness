@@ -2,6 +2,8 @@
 
 ## 2.2 · Release candidate
 
+- Renamed the project to Shortcuts-harness. The existing iCloud share, installed shortcut and project folders keep their original names.
+- Added an iCloud installation link, a QR code and a [user guide](docs/USAGE.md) covering models, editing, export and recovery.
 - Translated shortcut menus, prompts, progress notifications, errors, project reports and review instructions to English. Existing source text and saved project content are preserved.
 - Added a Recent Projects picker for the last 20 names and a project menu for continuing, editing, exporting, inspecting, copying and importing changes. Open from Files still accepts a saved request or snapshot.
 - Kept ChatGPT as an explicit model option with a sharing notice. Auto uses Apple Intelligence only.

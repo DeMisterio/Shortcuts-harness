@@ -1,6 +1,8 @@
-# Building on a Mac
+# Building Shortcuts-harness on a Mac
 
 Use Python 3.10 or later with its standard library and make. Work from the repository root or the extracted source archive. The generator is independent of historical shortcut files.
+
+The project and release ZIPs use **Shortcuts-harness**. The signed 2.2 shortcut and its iCloud Drive folder retain **Iphone-VideCode** so the shared workflow can find existing projects and checkpoints.
 
 To check the signed download in a Git checkout, run `(cd downloads && shasum -a 256 -c SHA256SUMS)`. To list its actions on macOS, run `python3 src/inspect_workflow.py "downloads/Iphone-VideCode 2.2.shortcut"`.
 

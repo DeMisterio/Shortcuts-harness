@@ -3,13 +3,17 @@
 from hashlib import sha256
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
-from agent import RELEASE, Agent
+from agent import PROJECT_NAME, RELEASE, VERSION, Agent
 from inspect_workflow import ACTIONS, ROOT, load
 from validate import validate
 
-SLUG = RELEASE.replace(" ", "-")
+SLUG = f"{PROJECT_NAME}-{VERSION}"
 SHORTCUT = RELEASE + ".shortcut"
-GUIDE = ("README.md", "LICENSE", "CHANGELOG.md", "docs/VALIDATION.md", "docs/DEVELOPMENT.md")
+GUIDE = (
+    "README.md", "LICENSE", "CHANGELOG.md",
+    "docs/USAGE.md", "docs/VALIDATION.md", "docs/DEVELOPMENT.md",
+    "docs/assets/header.svg", "docs/assets/add.svg", "docs/assets/install.png",
+)
 SOURCE = GUIDE + (
     "Makefile", ".gitignore",
     "src/agent.py", "src/build.py", "src/fixtures.py", "src/inspect_workflow.py",
